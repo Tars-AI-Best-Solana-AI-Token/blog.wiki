@@ -20,9 +20,9 @@ Solana's low transaction fees are another reason it's becoming increasingly popu
 
 Solana’s developer ecosystem is robust and continually growing. Solana provides a suite of tools and resources to help developers easily build decentralized applications. This includes everything from Solana's native programming language, Rust, to developer incentives and grants. These resources encourage more AI-related projects to migrate to Solana, making it a hub for innovation in blockchain and AI.
 
-**2. Best Solana AI Tokens to Watch in 2024**
+**2. Best Solana AI Tokens to Watch in 2025**
 
-There are several promising AI tokens on Solana that have the potential to transform industries by leveraging the scalability and speed of the Solana network. Let’s explore some of the best Solana AI tokens to watch out for in 2024.
+There are several promising AI tokens on Solana that have the potential to transform industries by leveraging the scalability and speed of the Solana network. Let’s explore some of the best Solana AI tokens to watch out for in 2025.
 
 **a) Fetch.ai (FET)**
 
@@ -94,4 +94,4 @@ In the coming years, AI on Solana could drive major changes in how we approach d
 
 **Conclusion**
 
-Solana’s scalability, low transaction costs, and strong developer ecosystem make it a top choice for AI-based blockchain projects. Whether you're looking for the best Solana tokens to buy or AI tokens on Solana, the ecosystem offers several promising opportunities in 2024. Always conduct thorough research, consider the utility and growth potential of each token, and stay updated on the latest market trends to maximize your investment returns. By doing so, you’ll be well-equipped to navigate the world of Solana and AI blockchain tokens.
+Solana’s scalability, low transaction costs, and strong developer ecosystem make it a top choice for AI-based blockchain projects. Whether you're looking for the best Solana tokens to buy or AI tokens on Solana, the ecosystem offers several promising opportunities in 2025. Always conduct thorough research, consider the utility and growth potential of each token, and stay updated on the latest market trends to maximize your investment returns. By doing so, you’ll be well-equipped to navigate the world of Solana and AI blockchain tokens.
